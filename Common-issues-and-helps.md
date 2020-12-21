@@ -9,3 +9,7 @@ Question 02:
 Zahtjev za plaćanje nije ispravan, kod greske 400
 
 > Check you response and success URL points to `https://your-domain/checkout` url on both fields of response and url failed url form. Regenerate secret key from T-Com PayWay and re-enter a new secret key into Woocommerce PayWay plugin configuration page.
+
+Additional questions:
+
+[Response URL is wrong](https://github.com/marinsagovac/woocommerce-tcom-payway/wiki/Response-URL-is-wrong)
